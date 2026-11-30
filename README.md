@@ -11,11 +11,13 @@ I'm currently open to new opportunities as **a Data Analyst** or **Business Inte
 
 ## 👩‍💻 Technical Skills
 
-**Languages:** Python, SQL
+**Microsoft Fabric:** Preparing data in lakehouses and warehouses, designing star schemas, building Direct Lake semantic models, configuring workspace access and row-level security (RLS)
+
+**Languages:** Python, SQL, Kusto Query Language (KQL)
 
 **Data Analysis:** Pandas, NumPy, Data Cleaning, Data Validation, Exploratory Data Analysis (EDA), KPI Analysis, Trend Analysis
 
-**Business Intelligence & Visualization:** Power BI (DAX), Tableau, Microsoft Excel
+**Business Intelligence & Visualization:** Power BI (DAX measures and performance tuning), Tableau, Microsoft Excel
 
 **Data Processing & Automation:** ETL Concepts, Data Transformation, Reporting Automation, n8n Workflow Automation
 
@@ -23,7 +25,7 @@ I'm currently open to new opportunities as **a Data Analyst** or **Business Inte
 
 **Cloud:** AWS (Foundational Knowledge)
 
-**Tools & Workflow:** Git, GitHub, Jupyter Notebook, Google Colab, VS Code
+**Tools & Workflow:** Git, GitHub, Fabric workspace Git integration, Fabric deployment pipelines, Jupyter Notebook, Google Colab, VS Code
 
 ## 📫 Let's Connect
 
