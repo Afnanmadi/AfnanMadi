@@ -5,6 +5,10 @@ I recently completed **a Business Intelligence Analyst** Diploma at **Willis Col
 
 I'm currently open to new opportunities as **a Data Analyst** or **Business Intelligence Analyst**, where I can apply my technical skills, analytical mindset, and passion for data to help organizations make informed, data-driven decisions
 
+## 🎓 Certifications
+
+**[Microsoft Certified: Fabric Analytics Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/)** (DP-600) · Earned November 2026
+
 ## 👩‍💻 Technical Skills
 
 **Languages:** Python, SQL
