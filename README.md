@@ -7,7 +7,7 @@ I'm currently open to new opportunities as **a Data Analyst** or **Business Inte
 
 ## 🎓 Certifications
 
-**[Microsoft Certified: Fabric Analytics Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/) (DP-600)** · Earned November 2026
+**[Microsoft Certified: Fabric Analytics Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/fabric-analytics-engineer-associate/)**
 
 ## 👩‍💻 Technical Skills
 
